@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="260" src="./assets/pixel-buddy.svg" alt="pixel plant buddy" />
+  <img width="260" src="./assets/pixel-plant-headphones.svg" alt="pixel plant with headphones" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=E0E7FF&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leonardo!;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leonardo!" />
 </div>
