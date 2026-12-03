@@ -70,13 +70,15 @@ const leonardo = {
 </table>
 </div>
 
-## 📜 Certifications
+## 📜 Certifications (clickable)
 
 <div align="center">
-
-[![NYU Tandon Data Science Bootcamp](https://img.shields.io/badge/NYU%20Tandon-Data%20Science%20Bootcamp-1E6FFF?style=for-the-badge&labelColor=000000)](https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/data-science-bootcamp)
-[![NYU Tandon LeetCode Bootcamp](https://img.shields.io/badge/NYU%20Tandon-LeetCode%20Bootcamp-1E6FFF?style=for-the-badge&labelColor=000000&logo=leetcode&logoColor=3B82F6)](https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/leetcode-bootcamp)
-
+<table>
+<tr>
+<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/data-science-bootcamp"><img src="./assets/cert-datascience.svg" width="380" alt="NYU Tandon Data Science Bootcamp" /></a></td>
+<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/leetcode-bootcamp"><img src="./assets/cert-leetcode.svg" width="380" alt="NYU Tandon LeetCode Bootcamp" /></a></td>
+</tr>
+</table>
 </div>
 
 ## 📈 GitHub streak
