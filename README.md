@@ -1,21 +1,21 @@
 <div align="center">
   <img width="280" src="./assets/pixel-peashooter.svg" alt="pixel art peashooter" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=E0E7FF&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leonardo!;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leonardo!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=D4EE71&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leonardo!;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leonardo!" />
 </div>
 
 <div align="center">
-  <a href="mailto:lv2221@nyu.edu"><img src="https://img.shields.io/badge/-lv2221@nyu.edu-000000?style=for-the-badge&logo=maildotru&logoColor=3B82F6" alt="Email" /></a>
-  <a href="tel:+19297093078"><img src="https://img.shields.io/badge/-929--709--3078-000000?style=for-the-badge&logo=phone&logoColor=3B82F6" alt="Phone" /></a>
-  <a href="https://ssqrd.co"><img src="https://img.shields.io/badge/-SSQRD-1E6FFF?style=for-the-badge&logo=shopify&logoColor=white" alt="SSQRD" /></a>
-  <a href="https://nyumariachi.com"><img src="https://img.shields.io/badge/-nyumariachi.com-1E6FFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nyumariachi.com" /></a>
+  <a href="mailto:lv2221@nyu.edu"><img src="https://img.shields.io/badge/-lv2221@nyu.edu-000000?style=for-the-badge&logo=maildotru&logoColor=88B53E" alt="Email" /></a>
+  <a href="tel:+19297093078"><img src="https://img.shields.io/badge/-929--709--3078-000000?style=for-the-badge&logo=phone&logoColor=88B53E" alt="Phone" /></a>
+  <a href="https://ssqrd.co"><img src="https://img.shields.io/badge/-SSQRD-507A21?style=for-the-badge&logo=shopify&logoColor=white" alt="SSQRD" /></a>
+  <a href="https://nyumariachi.com"><img src="https://img.shields.io/badge/-nyumariachi.com-507A21?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nyumariachi.com" /></a>
 </div>
 
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=LeoLobo9906&label=profile%20views&color=1E6FFF&style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=LeoLobo9906&label=profile%20views&color=507A21&style=flat-square" alt="profile views" />
 </div>
 
-## 💙 A little about me...
+## 💚 A little about me...
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
@@ -84,5 +84,5 @@ const leonardo = {
 ## 📈 GitHub streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=LeoLobo9906&hide_border=true&background=000000&ring=1E6FFF&fire=3B82F6&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=3B82F6&sideLabels=3B82F6&dates=9CA3AF&stroke=1E3A8A" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=LeoLobo9906&hide_border=true&background=000000&ring=507A21&fire=88B53E&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=88B53E&sideLabels=88B53E&dates=9CA3AF&stroke=375916" alt="GitHub streak" />
 </div>

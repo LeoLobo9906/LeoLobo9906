@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="200" viewBox="0 0 400 200">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#0A1A3F"/></linearGradient></defs>
-  <rect x="1" y="1" width="398" height="198" rx="18" fill="url(#g)" stroke="#1E6FFF" stroke-width="2"/>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000000"/><stop offset="1" stop-color="#14210A"/></linearGradient></defs>
+  <rect x="1" y="1" width="398" height="198" rx="18" fill="url(#g)" stroke="#507A21" stroke-width="2"/>
   <g font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
-    <text x="28" y="42" font-size="12" letter-spacing="2" fill="#3B82F6" font-weight="700">WEBSITE</text>
+    <text x="28" y="42" font-size="12" letter-spacing="2" fill="#88B53E" font-weight="700">WEBSITE</text>
     <text x="28" y="78" font-size="26" font-weight="700" fill="#FFFFFF">🎺 NYU Mariachi</text>
     <text x="28" y="112" font-size="15" fill="#CBD5E1">The live website for NYU's</text>
 <text x="28" y="134" font-size="15" fill="#CBD5E1">mariachi club: nyumariachi.com</text>
-    <text x="28" y="178" font-size="12" fill="#60A5FA" font-family="monospace">Next.js · TypeScript</text>
-    <text x="368" y="44" font-size="20" fill="#1E6FFF" text-anchor="end">↗</text>
+    <text x="28" y="178" font-size="12" fill="#AFD658" font-family="monospace">Next.js · TypeScript</text>
+    <text x="368" y="44" font-size="20" fill="#507A21" text-anchor="end">↗</text>
   </g>
 </svg>
