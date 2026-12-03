@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="280" src="./assets/peashooter-dance.svg" alt="pixel art peashooter" />
+  <img width="280" src="./assets/peashooter-breeze.svg" alt="pixel art peashooter" />
   <br/>
   <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=D4EE71&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leonardo!;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leonardo!" />
 </div>
