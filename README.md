@@ -24,20 +24,29 @@ I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2
 I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand.
 
 ```javascript
-const leonardo = {
-  school:    "NYU Tandon '28",
-  major:     "Computer Science",
-  minor:     "Math",
-  basedIn:   "New York City",
-  speaks:    ["English", "Spanish"],
-  building:  "SSQRD",
-  languages: ["Python", "TypeScript", "JavaScript", "C++", "C", "Java"],
-  mobile:    ["React Native", "Expo"],
-  web:       ["React", "Next.js", "Node.js", "Tailwind"],
-  data:      ["pandas", "Supabase", "Typesense", "Firebase"],
-  hardware:  ["Arduino", "Fusion 360", "Revit", "Tinkercad"],
-  onRepeat:  ["The Strokes", "Peso Pluma", "Malcolm Todd"],
-  games:     ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"],
+const LEONARDO = {
+    institutions: {
+        university: "NYU Tandon School of Engineering",
+        classOf: 2028,
+        major: "Computer Science",
+        minor: "Math"
+    },
+    personal: {
+        basedIn: "New York City",
+        speaks: ["English", "Spanish"],
+        building: "SSQRD",
+        hobbies: {
+            onRepeat: ["The Strokes", "Peso Pluma", "Malcolm Todd"],
+            games: ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"]
+        }
+    },
+    languages: ["Python", "TypeScript", "JavaScript", "C++", "C", "Java"],
+    programming: {
+        mobile: ["React Native", "Expo"],
+        web: ["React", "Next.js", "Node.js", "Tailwind"],
+        data: ["pandas", "Supabase", "Typesense", "Firebase"]
+    },
+    hardware: ["Arduino", "Fusion 360", "Revit", "Tinkercad"]
 };
 ```
 
