@@ -19,7 +19,7 @@
   <img src="./assets/about-nyu-g.svg" width="390" alt="NYU Tandon: Computer Science + Math minor, Class of 2028, New York City" />
   <img src="./assets/about-ta-g.svg" width="390" alt="Head TA: CS-UY 1113 Intro to Python, leading 10 TAs for 140+ students a semester" />
   <br/>
-  <a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-g.svg" width="790" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a>
+  <a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-g2.svg" width="790" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a>
 </div>
 
 **SSQRD** is a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, plain-language search in 15 languages, and a camera that finds similar pieces from a photo.
@@ -50,16 +50,12 @@ const LEO = {
         ai: ["Claude", "OpenAI", "Gemini"],
         tools: ["Git", "VS Code"]
     },
-    ssqrd: { // private repo, live on the App Store
-        mobile: ["React Native", "Expo"],
-        backend: ["Supabase", "PostgreSQL", "Typesense"]
-    },
     hardware: ["Arduino", "force sensors", "I2C LCD", "RF radio modules"]
 };
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css,nextjs,react,tailwind,sklearn,supabase,postgres,arduino,git,vscode&theme=dark&perline=15" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css,nextjs,react,tailwind,sklearn,arduino,git,vscode&theme=dark&perline=15" alt="skills" />
 </div>
 
 ## <img src="./assets/px-projects.svg" height="26" alt="" /> Projects
