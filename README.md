@@ -7,8 +7,6 @@
 <div align="center">
   <a href="mailto:lv2221@nyu.edu"><img src="https://img.shields.io/badge/-lv2221@nyu.edu-000000?style=for-the-badge&logo=maildotru&logoColor=88B53E" alt="Email" /></a>
   <a href="tel:+19297093078"><img src="https://img.shields.io/badge/-929--709--3078-000000?style=for-the-badge&logo=phone&logoColor=88B53E" alt="Phone" /></a>
-  <a href="https://ssqrd.co"><img src="https://img.shields.io/badge/-SSQRD-507A21?style=for-the-badge&logo=shopify&logoColor=white" alt="SSQRD" /></a>
-  <a href="https://nyumariachi.com"><img src="https://img.shields.io/badge/-nyumariachi.com-507A21?style=for-the-badge&logo=googlechrome&logoColor=white" alt="nyumariachi.com" /></a>
 </div>
 
 <div align="center">
