@@ -6,7 +6,6 @@
 
 <div align="center">
   <a href="mailto:lv2221@nyu.edu"><img src="https://img.shields.io/badge/-lv2221@nyu.edu-000000?style=for-the-badge&logo=maildotru&logoColor=88B53E" alt="Email" /></a>
-  <a href="tel:+19297093078"><img src="https://img.shields.io/badge/-929--709--3078-000000?style=for-the-badge&logo=phone&logoColor=88B53E" alt="Phone" /></a>
 </div>
 
 <div align="center">
@@ -17,7 +16,7 @@
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
-**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app.
+**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). SSQRD was founded in New York in 2023 and has **339K followers on Instagram** ([@ssqrd.co](https://www.instagram.com/ssqrd.co/)).
 
 I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand.
 
@@ -65,7 +64,7 @@ const LEO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd-v2.svg" width="380" alt="SSQRD" /></a></td>
+<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd-v3.svg" width="380" alt="SSQRD" /></a></td>
 <td><a href="https://nyumariachi.com"><img src="./assets/card-mariachi-v2.svg" width="380" alt="NYU Mariachi" /></a></td>
 </tr>
 <tr>
