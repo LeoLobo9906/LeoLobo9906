@@ -16,15 +16,10 @@
 ## <img src="./assets/px-about.svg" height="26" alt="" /> A little about me...
 
 <div align="center">
-<table>
-<tr>
-<td><img src="./assets/about-nyu.svg" width="380" alt="NYU Tandon: Computer Science + Math minor, Class of 2028, New York City" /></td>
-<td><img src="./assets/about-ta.svg" width="380" alt="Head TA: CS-UY 1113 Intro to Python, leading 10 TAs for 140+ students a semester" /></td>
-</tr>
-<tr>
-<td colspan="2"><a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-v2.svg" width="780" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a></td>
-</tr>
-</table>
+  <img src="./assets/about-nyu-g.svg" width="390" alt="NYU Tandon: Computer Science + Math minor, Class of 2028, New York City" />
+  <img src="./assets/about-ta-g.svg" width="390" alt="Head TA: CS-UY 1113 Intro to Python, leading 10 TAs for 140+ students a semester" />
+  <br/>
+  <a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-g.svg" width="790" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a>
 </div>
 
 **SSQRD** is a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, plain-language search in 15 languages, and a camera that finds similar pieces from a photo.
