@@ -6,6 +6,7 @@
 
 <div align="center">
   <a href="mailto:lv2221@nyu.edu"><img src="https://img.shields.io/badge/-lv2221@nyu.edu-000000?style=for-the-badge&logo=maildotru&logoColor=88B53E" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/leonardo-villalobos-87649a262"><img src="https://img.shields.io/badge/-LinkedIn-000000?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHJlY3Qgd2lkdGg9IjE2IiBoZWlnaHQ9IjE2IiByeD0iMiIgZmlsbD0iIzg4QjUzRSIvPjxyZWN0IHg9IjMiIHk9IjMiIHdpZHRoPSIyIiBoZWlnaHQ9IjIiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSIzIiB5PSI2IiB3aWR0aD0iMiIgaGVpZ2h0PSI3IiBmaWxsPSIjMDAwIi8%2BPHJlY3QgeD0iNyIgeT0iNiIgd2lkdGg9IjIiIGhlaWdodD0iNyIgZmlsbD0iIzAwMCIvPjxyZWN0IHg9IjkiIHk9IjYiIHdpZHRoPSIzIiBoZWlnaHQ9IjIiIGZpbGw9IiMwMDAiLz48cmVjdCB4PSIxMSIgeT0iNyIgd2lkdGg9IjIiIGhlaWdodD0iNiIgZmlsbD0iIzAwMCIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
 </div>
 
 <div align="center">
@@ -18,10 +19,10 @@
 <table>
 <tr>
 <td><img src="./assets/about-nyu.svg" width="380" alt="NYU Tandon: Computer Science + Math minor, Class of 2028, New York City" /></td>
-<td><a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/about-ssqrd.svg" width="380" alt="Founding Engineer at SSQRD: I build and ship the mobile app" /></a></td>
+<td><img src="./assets/about-ta.svg" width="380" alt="Head TA: CS-UY 1113 Intro to Python, leading 10 TAs for 140+ students a semester" /></td>
 </tr>
 <tr>
-<td colspan="2"><a href="https://ssqrd.co"><img src="./assets/ssqrd-numbers.svg" width="780" alt="SSQRD in numbers: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a></td>
+<td colspan="2"><a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-v2.svg" width="780" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a></td>
 </tr>
 </table>
 </div>
@@ -41,7 +42,7 @@ const LEO = {
     personal: {
         basedIn: "New York City",
         speaks: ["English", "Spanish"],
-        role: "Founding Engineer @ SSQRD",
+        roles: ["Founding Engineer @ SSQRD", "Head TA, CS-UY 1113 @ NYU Tandon"],
         hobbies: {
             onRepeat: ["The Strokes", "Peso Pluma", "Malcolm Todd"],
             games: ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"]
