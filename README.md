@@ -59,12 +59,12 @@ const LEONARDO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd.svg" width="380" alt="SSQRD" /></a></td>
-<td><a href="https://nyumariachi.com"><img src="./assets/card-mariachi.svg" width="380" alt="NYU Mariachi" /></a></td>
+<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd-v2.svg" width="380" alt="SSQRD" /></a></td>
+<td><a href="https://nyumariachi.com"><img src="./assets/card-mariachi-v2.svg" width="380" alt="NYU Mariachi" /></a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/LeoLobo9906/Force-glove-Engineering-and-Design-"><img src="./assets/card-glove.svg" width="380" alt="Force Glove" /></a></td>
-<td><a href="https://github.com/LeoLobo9906/Daily_leetcode"><img src="./assets/card-leetcode.svg" width="380" alt="Daily LeetCode" /></a></td>
+<td><a href="https://github.com/LeoLobo9906/Force-glove-Engineering-and-Design-"><img src="./assets/card-glove-v2.svg" width="380" alt="Force Glove" /></a></td>
+<td><a href="https://github.com/LeoLobo9906/Daily_leetcode"><img src="./assets/card-leetcode-v2.svg" width="380" alt="Daily LeetCode" /></a></td>
 </tr>
 </table>
 </div>
@@ -74,7 +74,7 @@ const LEONARDO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/LeoLobo9906/NFL-Big-Data-Bowl-2026"><img src="./assets/card-nfl.svg" width="380" alt="NFL Big Data Bowl 2026" /></a></td>
+<td><a href="https://github.com/LeoLobo9906/NFL-Big-Data-Bowl-2026"><img src="./assets/card-nfl-v2.svg" width="380" alt="NFL Big Data Bowl 2026" /></a></td>
 </tr>
 </table>
 </div>
@@ -84,8 +84,8 @@ const LEONARDO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/data-science-bootcamp"><img src="./assets/cert-datascience.svg" width="380" alt="NYU Tandon Data Science Bootcamp" /></a></td>
-<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/leetcode-bootcamp"><img src="./assets/cert-leetcode.svg" width="380" alt="NYU Tandon LeetCode Bootcamp" /></a></td>
+<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/data-science-bootcamp"><img src="./assets/cert-datascience-v2.svg" width="380" alt="NYU Tandon Data Science Bootcamp" /></a></td>
+<td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/leetcode-bootcamp"><img src="./assets/cert-leetcode-v2.svg" width="380" alt="NYU Tandon LeetCode Bootcamp" /></a></td>
 </tr>
 </table>
 </div>
