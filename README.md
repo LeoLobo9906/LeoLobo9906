@@ -38,18 +38,25 @@ const LEONARDO = {
             games: ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"]
         }
     },
-    languages: ["Python", "TypeScript", "JavaScript", "C++", "C", "Java"],
+    languages: ["Python", "TypeScript", "JavaScript", "C++", "C", "Java", "SQL", "HTML/CSS"],
     programming: {
         mobile: ["React Native", "Expo"],
-        web: ["React", "Next.js", "Node.js", "Tailwind"],
-        data: ["pandas", "Supabase", "Typesense", "Firebase"]
+        web: ["React", "Next.js", "Astro", "Tailwind", "Framer Motion", "GSAP", "Vite"],
+        backend: ["Node.js", "Express", "Supabase", "PostgreSQL", "Firebase", "Typesense"],
+        dataScience: ["pandas", "NumPy", "scikit-learn", "SciPy", "Matplotlib", "TabPFN"],
+        gameDev: ["raylib", "GLSL shaders"],
+        devOps: ["Git", "Docker"]
     },
-    hardware: ["Arduino", "Fusion 360", "Revit", "Tinkercad"]
+    hardware: {
+        microcontrollers: ["Arduino"],
+        digitalDesign: ["Verilog", "Assembly"],
+        cad: ["Fusion 360", "Revit", "Tinkercad"]
+    }
 };
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java,react,nextjs,nodejs,supabase,firebase,tailwind,git,arduino,vscode&theme=dark&perline=15" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java,html,css,react,nextjs,astro,nodejs,express,tailwind,vite,supabase,postgres,firebase,sklearn,docker,git,verilog,arduino,vscode&theme=dark&perline=12" alt="skills" />
 </div>
 
 ## 🛠️ Projects (clickable)
