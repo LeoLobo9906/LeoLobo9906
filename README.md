@@ -45,7 +45,8 @@ const LEONARDO = {
         backend: ["Node.js", "Express", "Supabase", "PostgreSQL", "Firebase", "Typesense"],
         dataScience: ["pandas", "NumPy", "scikit-learn", "SciPy", "Matplotlib", "TabPFN"],
         gameDev: ["raylib", "GLSL shaders"],
-        devOps: ["Git", "Docker"]
+        devOps: ["Git", "Docker"],
+        ai: ["Claude", "OpenAI", "Gemini"]
     },
     hardware: {
         microcontrollers: ["Arduino"],
@@ -93,10 +94,4 @@ const LEONARDO = {
 <td><a href="https://engineering.nyu.edu/life-tandon/tandon-career-hub/resources-students/leetcode-bootcamp"><img src="./assets/cert-leetcode-v2.svg" width="380" alt="NYU Tandon LeetCode Bootcamp" /></a></td>
 </tr>
 </table>
-</div>
-
-## 📈 GitHub streak
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=LeoLobo9906&hide_border=true&background=000000&ring=507A21&fire=88B53E&currStrNum=FFFFFF&sideNums=FFFFFF&currStrLabel=88B53E&sideLabels=88B53E&dates=9CA3AF&stroke=375916" alt="GitHub streak" />
 </div>
