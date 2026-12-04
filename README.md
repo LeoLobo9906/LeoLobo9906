@@ -14,19 +14,21 @@
 
 ## <img src="./assets/px-about.svg" height="26" alt="" /> A little about me...
 
-I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
-
-**I'm a founding engineer at SSQRD**, where I build and ship the mobile app ([live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104)).
-
-SSQRD is a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, plain-language search in 15 languages, and a camera that finds similar pieces from a photo.
-
-Founded in New York in 2023, it grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
-
 <div align="center">
-  <img src="./assets/ssqrd-stats.svg" width="800" alt="SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" />
+<table>
+<tr>
+<td><img src="./assets/about-nyu.svg" width="380" alt="NYU Tandon: Computer Science + Math minor, Class of 2028, New York City" /></td>
+<td><a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/about-ssqrd.svg" width="380" alt="Founding Engineer at SSQRD: I build and ship the mobile app" /></a></td>
+</tr>
+<tr>
+<td colspan="2"><a href="https://ssqrd.co"><img src="./assets/ssqrd-numbers.svg" width="780" alt="SSQRD in numbers: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a></td>
+</tr>
+</table>
 </div>
 
-I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand.
+**SSQRD** is a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, plain-language search in 15 languages, and a camera that finds similar pieces from a photo.
+
+Outside SSQRD, I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand. I speak English and Spanish.
 
 ```javascript
 const LEO = {
