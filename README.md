@@ -22,6 +22,8 @@
   <a href="https://apps.apple.com/us/app/ssqrd/id6779439104"><img src="./assets/ssqrd-numbers-g3.svg" width="790" alt="Founding Engineer at SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" /></a>
 </div>
 
+<br/>
+
 ```javascript
 const LEO = {
     institutions: {
