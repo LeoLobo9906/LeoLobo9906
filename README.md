@@ -16,7 +16,16 @@
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
-**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). SSQRD was founded in New York in 2023 and has **339K followers on Instagram** ([@ssqrd.co](https://www.instagram.com/ssqrd.co/)).
+**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/10M%2B-all--time%20shoppers-000000?style=for-the-badge&labelColor=507A21" alt="10M+ all-time shoppers" />
+  <img src="https://img.shields.io/badge/3M%2B-monthly%20visitors-000000?style=for-the-badge&labelColor=507A21" alt="3M+ monthly visitors" />
+  <img src="https://img.shields.io/badge/100K%2B-sign--ups-000000?style=for-the-badge&labelColor=507A21" alt="100K+ sign-ups" />
+  <img src="https://img.shields.io/badge/50K%2B-app%20downloads-000000?style=for-the-badge&labelColor=507A21" alt="50K+ app downloads" />
+  <img src="https://img.shields.io/badge/74-countries-000000?style=for-the-badge&labelColor=507A21" alt="74 countries" />
+  <img src="https://img.shields.io/badge/339K-on%20Instagram-000000?style=for-the-badge&labelColor=507A21" alt="339K on Instagram" />
+</div>
 
 I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand.
 
@@ -37,26 +46,23 @@ const LEO = {
             games: ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"]
         }
     },
-    languages: ["Python", "TypeScript", "JavaScript", "C++", "C", "Java", "SQL", "HTML/CSS"],
+    languages: ["Python", "TypeScript", "JavaScript", "C++", "HTML/CSS"],
     programming: {
-        mobile: ["React Native", "Expo"],
-        web: ["React", "Next.js", "Astro", "Tailwind", "Framer Motion", "GSAP", "Vite"],
-        backend: ["Node.js", "Express", "Supabase", "PostgreSQL", "Firebase", "Typesense"],
+        web: ["Next.js", "React", "Tailwind", "Framer Motion"],
         dataScience: ["pandas", "NumPy", "scikit-learn", "SciPy", "Matplotlib", "TabPFN"],
-        gameDev: ["raylib", "GLSL shaders"],
-        devOps: ["Git", "Docker"],
-        ai: ["Claude", "OpenAI", "Gemini"]
+        ai: ["Claude", "OpenAI", "Gemini"],
+        tools: ["Git", "VS Code"]
     },
-    hardware: {
-        microcontrollers: ["Arduino"],
-        digitalDesign: ["Verilog", "Assembly"],
-        cad: ["Fusion 360", "Revit", "Tinkercad"]
-    }
+    ssqrd: { // private repo, live on the App Store
+        mobile: ["React Native", "Expo"],
+        backend: ["Supabase", "PostgreSQL", "Typesense"]
+    },
+    hardware: ["Arduino", "force sensors", "I2C LCD", "RF radio modules"]
 };
 ```
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,c,java,html,css,react,nextjs,astro,nodejs,express,tailwind,vite,supabase,postgres,firebase,sklearn,docker,git,verilog,arduino,vscode&theme=dark&perline=12" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css,nextjs,react,tailwind,sklearn,supabase,postgres,arduino,git,vscode&theme=dark&perline=15" alt="skills" />
 </div>
 
 ## <img src="./assets/px-projects.svg" height="26" alt="" /> Projects (clickable)
@@ -64,7 +70,7 @@ const LEO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd-v3.svg" width="380" alt="SSQRD" /></a></td>
+<td><a href="https://ssqrd.co"><img src="./assets/card-ssqrd-v4.svg" width="380" alt="SSQRD" /></a></td>
 <td><a href="https://nyumariachi.com"><img src="./assets/card-mariachi-v2.svg" width="380" alt="NYU Mariachi" /></a></td>
 </tr>
 <tr>
