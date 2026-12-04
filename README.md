@@ -16,15 +16,10 @@
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
-**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads.
+**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
 
 <div align="center">
-  <img src="https://img.shields.io/badge/10M%2B-all--time%20shoppers-000000?style=for-the-badge&labelColor=507A21" alt="10M+ all-time shoppers" />
-  <img src="https://img.shields.io/badge/3M%2B-monthly%20visitors-000000?style=for-the-badge&labelColor=507A21" alt="3M+ monthly visitors" />
-  <img src="https://img.shields.io/badge/100K%2B-sign--ups-000000?style=for-the-badge&labelColor=507A21" alt="100K+ sign-ups" />
-  <img src="https://img.shields.io/badge/50K%2B-app%20downloads-000000?style=for-the-badge&labelColor=507A21" alt="50K+ app downloads" />
-  <img src="https://img.shields.io/badge/74-countries-000000?style=for-the-badge&labelColor=507A21" alt="74 countries" />
-  <img src="https://img.shields.io/badge/339K-on%20Instagram-000000?style=for-the-badge&labelColor=507A21" alt="339K on Instagram" />
+  <img src="./assets/ssqrd-stats.svg" width="800" alt="SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" />
 </div>
 
 I like work that mixes software, data and hardware: sports analytics, websites for the communities I'm part of, and things you can hold in your hand.
