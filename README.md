@@ -1,7 +1,7 @@
 <div align="center">
   <img width="280" src="./assets/peashooter-breeze.svg" alt="pixel art peashooter" />
   <br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=D4EE71&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leo!;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leo!" />
+  <img src="https://readme-typing-svg.demolab.com?font=Itim&size=40&duration=2200&pause=2500&color=D4EE71&center=true&vCenter=true&width=640&height=60&lines=Hey+there!+I'm+Leo!;Founding+Engineer+%40+SSQRD;CS+%2B+Math+%40+NYU+Tandon+'28" alt="Hey there! I'm Leo!" />
 </div>
 
 <div align="center">
@@ -16,7 +16,11 @@
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
-**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I'm a **founding engineer** at SSQRD: I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
+**I'm a founding engineer at SSQRD**, where I build and ship the mobile app ([live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104)).
+
+SSQRD is a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, plain-language search in 15 languages, and a camera that finds similar pieces from a photo.
+
+Founded in New York in 2023, it grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
 
 <div align="center">
   <img src="./assets/ssqrd-stats.svg" width="800" alt="SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" />
@@ -60,7 +64,7 @@ const LEO = {
   <img src="https://skillicons.dev/icons?i=py,ts,js,cpp,html,css,nextjs,react,tailwind,sklearn,supabase,postgres,arduino,git,vscode&theme=dark&perline=15" alt="skills" />
 </div>
 
-## <img src="./assets/px-projects.svg" height="26" alt="" /> Projects (clickable)
+## <img src="./assets/px-projects.svg" height="26" alt="" /> Projects
 
 <div align="center">
 <table>
@@ -75,7 +79,7 @@ const LEO = {
 </table>
 </div>
 
-## <img src="./assets/px-hackathons.svg" height="26" alt="" /> Hackathons & competitions (clickable)
+## <img src="./assets/px-hackathons.svg" height="26" alt="" /> Hackathons & competitions
 
 <div align="center">
 <table>
@@ -85,7 +89,7 @@ const LEO = {
 </table>
 </div>
 
-## <img src="./assets/px-certs.svg" height="26" alt="" /> Certifications (clickable)
+## <img src="./assets/px-certs.svg" height="26" alt="" /> Certifications
 
 <div align="center">
 <table>
