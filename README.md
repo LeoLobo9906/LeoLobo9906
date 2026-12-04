@@ -16,7 +16,7 @@
 
 I'm a **Computer Science major with a Math minor** at **NYU Tandon** (Class of 2028), based in New York City. I speak English and Spanish.
 
-**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
+**SSQRD is a big part of who I am.** It's a discovery app for global, often ethically focused fashion brands: an atlas of brands by country, a personalized feed, search in plain language (in 15 languages), and a camera that finds similar pieces from a photo. I'm a **founding engineer** at SSQRD: I build and ship the mobile app, which is [live on the App Store](https://apps.apple.com/us/app/ssqrd/id6779439104). Founded in New York in 2023, SSQRD grew with no venture funding and no paid ads, and the app has charted in the **Top 200 in App Store Shopping**.
 
 <div align="center">
   <img src="./assets/ssqrd-stats.svg" width="800" alt="SSQRD: 10M+ all-time shoppers, 3M+ monthly visitors, 100K+ sign-ups, 50K+ app downloads, 74 countries, 339K on Instagram" />
@@ -35,7 +35,7 @@ const LEO = {
     personal: {
         basedIn: "New York City",
         speaks: ["English", "Spanish"],
-        building: "SSQRD",
+        role: "Founding Engineer @ SSQRD",
         hobbies: {
             onRepeat: ["The Strokes", "Peso Pluma", "Malcolm Todd"],
             games: ["Kingdom Hearts", "Super Smash Bros. (R.O.B. main)", "PvZ: Garden Warfare 2"]
