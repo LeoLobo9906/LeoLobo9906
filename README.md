@@ -76,7 +76,7 @@ const LEO = {
 <div align="center">
 <table>
 <tr>
-<td><a href="https://github.com/LeoLobo9906/trash-robot"><img src="./assets/card-trashrobot.svg" width="380" alt="Trash Robot: 2nd place, Concrete Canoe Sustainability Hackday (NYU x OpenAI)" /></a></td>
+<td><a href="https://github.com/LeoLobo9906/trash-robot"><img src="./assets/card-trashrobot.svg" width="380" alt="OpenAI Hackday: Trash Robot, 2nd place" /></a></td>
 <td><a href="https://github.com/LeoLobo9906/NFL-Big-Data-Bowl-2026"><img src="./assets/card-nfl-v2.svg" width="380" alt="NFL Big Data Bowl 2026" /></a></td>
 </tr>
 </table>
