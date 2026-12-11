@@ -1,0 +1,47 @@
+name: Daily peashooter
+
+on:
+  schedule:
+    # Midnight in New York is 04:00 UTC in summer and 05:00 UTC in winter.
+    # Run at both; the script picks the pea from the New York date, so the
+    # second run is a no-op.
+    - cron: "5 4 * * *"
+    - cron: "5 5 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - README.template.md
+      - scripts/build_readme.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-peashooter
+  cancel-in-progress: false
+
+jobs:
+  rotate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build README for today's peashooter
+        run: python scripts/build_readme.py
+
+      - name: Commit if anything changed
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Already showing today's peashooter."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md themes/
+          git commit -m "Daily peashooter: $(python scripts/build_readme.py --which)"
+          git push
